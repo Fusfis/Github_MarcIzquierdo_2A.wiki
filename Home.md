@@ -1,6 +1,4 @@
-Welcome to the Github_MarcIzquierdo_2A wiki!
-
-[![Imagen](https://github.com/Fusfis/Github_MarcIzquierdo_2A/blob/master/images/Pere.jpg)](google.com) Esto es para poner el link
+[https://es.wikipedia.org/wiki/Pok%C3%A9mon#/media/Archivo:International_Pok%C3%A9mon_logo.svg]() 
 
 gfhfhgf | cdhfdgh
 ---------------------- | --------------------
