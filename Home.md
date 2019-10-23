@@ -11,7 +11,7 @@ Cubone |
 ![Imatge](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/65/latest/20170615210232/Cubone.png/200px-Cubone.png) |
 
 
-Datos | 
+Datos | Datos
 ---| ---
 ALTURA | 0,4m
 PESO | 6,5kg
