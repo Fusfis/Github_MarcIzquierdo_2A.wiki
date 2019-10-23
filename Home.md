@@ -11,9 +11,17 @@ Cubone |
 ![Imatge](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/65/latest/20170615210232/Cubone.png/200px-Cubone.png) |
 
 
+Datos | 
+---| ---
+ALTURA | 0,4m
+PESO | 6,5kg
+SALUD | 50
+VELOCIDAD | 35
+ATAQUE | 50
+DEFENSA | 95
+ATAQUE ESPECIAL | 40
+DEFENSA ESPECIAL | 50
 
-hi | hi
----------------------- | --------------------
 
 [La otra página](Marowak)
 
