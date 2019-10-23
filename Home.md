@@ -2,9 +2,9 @@
 
 En esta wiki voy hablar sobre mi pokemon preferido "Cubone", por su historia.  
 
-gfhfhgf | cdhfdgh
+Cubone | Marowak
 ---------------------- | --------------------
-gfhfhgf | cdhfdgh
+[Imatge](https://www.freepng.es/png-nhojg9/) | [Imatge](https://www.pngfind.com/mpng/hRimThh_marowak-pokemon-marowak-hd-png-download/)
 gfhfhgf | cdhfdgh
 gfhfhgf | cdhfdgh
 
