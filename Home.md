@@ -6,9 +6,9 @@ A Cubone le ahoga la pena porque no volverá a ver jamás a su madre. La luna le
 
 **Número de la Pokédex #104** 
 
-Cubone | Marowak
+Cubone | 
 ---------------------- | --------------------
-![Imatge](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/65/latest/20170615210232/Cubone.png/200px-Cubone.png) | ![Imatge](https://www.wikidex.net/wiki/Archivo:Marowak.png)
+![Imatge](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/65/latest/20170615210232/Cubone.png/200px-Cubone.png) |
 []() | []()
 
 
