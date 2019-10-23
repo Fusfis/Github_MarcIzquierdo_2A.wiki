@@ -1,5 +1,4 @@
 Welcome to the Github_MarcIzquierdo_2A wiki!
 
-[Texto](URL) Esto es para poner el link
+[![Imagen](https://github.com/Fusfis/Github_MarcIzquierdo_2A/blob/master/images/Pere.jpg)](google.com) Esto es para poner el link
 
-![Imagen](URL)
